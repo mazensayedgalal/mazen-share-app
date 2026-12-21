@@ -41,6 +41,8 @@
     }
     .download:hover, .download:focus { background: var(--brand-dark); border-color: var(--brand-dark); }
     .download:focus { outline: 5px solid #101614; outline-offset: 4px; }
+    .downloads { display: grid; gap: 0.9rem; margin: 0 0 1rem; }
+    .download .size { display: block; font-size: 1.05rem; font-weight: 400; margin-top: 0.35rem; }
     .facts { text-align: center; font-size: 1.05rem; color: #3a4a45; margin: 1rem 0 2.25rem; }
     h2 { font-size: 1.5rem; margin: 2rem 0 0.75rem; border-top: 3px solid #e3ece9; padding-top: 1.25rem; }
     p { margin: 0 0 1.1rem; }
@@ -55,8 +57,13 @@
     <header>
       <h1>مدير الهاتف</h1>
       <p class="version">الإصدار الرسمي 1.0</p>
-      <a class="download" href="mazen-1.0.apk" download="mazen-1.0.apk">نزّل التطبيق</a>
-      <p class="facts">الحجم ١٤٫٨ ميجابايت · أندرويد ٥ وأحدث · مجاني بالكامل</p>
+      <div class="downloads">
+        <a class="download" href="mazen-1.0-64bit.apk" download="mazen-1.0-64bit.apk"
+           aria-label="نزّل ٦٤ بت، للموبايلات الحديثة، الحجم ١٤٫٨ ميجابايت">نزّل ٦٤ بت<span class="size">الحجم ١٤٫٨ ميجابايت</span></a>
+        <a class="download" href="mazen-1.0-32bit.apk" download="mazen-1.0-32bit.apk"
+           aria-label="نزّل ٣٢ بت، للموبايلات القديمة، الحجم ١٤٫٥ ميجابايت">نزّل ٣٢ بت<span class="size">الحجم ١٤٫٥ ميجابايت</span></a>
+      </div>
+      <p class="facts">أندرويد ٥ وأحدث · مجاني بالكامل</p>
     </header>
 
     <section aria-label="عن التطبيق">
